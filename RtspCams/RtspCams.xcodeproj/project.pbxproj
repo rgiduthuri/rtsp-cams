@@ -1,0 +1,500 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A0000000000000000000000B /* Viewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000005 /* Viewer.swift */; };
+		A00000000000000000000010 /* ViewportGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000000F /* ViewportGeometry.swift */; };
+		B0000000000000000000000A /* Tests/RtspCamsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* Tests/RtspCamsUITests.swift */; };
+		C00000000000000000000003 /* RtspCams/StreamPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* RtspCams/StreamPlayback.swift */; };
+		C00000000000000000000004 /* RtspCams/StreamAddress.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* RtspCams/StreamAddress.swift */; };
+		C00000000000000000000006 /* MobileVLCKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* MobileVLCKit.xcframework */; };
+		C00000000000000000000008 /* MobileVLCKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* MobileVLCKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C0000000000000000000000B /* Fixtures/FixtureMotion.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000009 /* Fixtures/FixtureMotion.mp4 */; };
+		F0000000000000000000001A /* Licenses/LGPL-2.1.txt in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000019 /* Licenses/LGPL-2.1.txt */; };
+		F00000000000000000000031 /* Licenses/THIRD-PARTY-NOTICES.txt in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000030 /* Licenses/THIRD-PARTY-NOTICES.txt */; };
+		F0000000000000000000001C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000001B /* PrivacyInfo.xcprivacy */; };
+		D00000000000000000000003 /* RtspCams/CameraConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000001 /* RtspCams/CameraConfiguration.swift */; };
+		D00000000000000000000004 /* RtspCams/ConnectionPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000002 /* RtspCams/ConnectionPolicy.swift */; };
+		D00000000000000000000006 /* RtspCams/CameraHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000005 /* RtspCams/CameraHome.swift */; };
+		F00000000000000000000002 /* RtspCams/HEVCRewrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* RtspCams/HEVCRewrap.swift */; };
+		F00000000000000000000008 /* RtspCams/App.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* RtspCams/App.swift */; };
+		F00000000000000000000010 /* RtspCams/CameraSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* RtspCams/CameraSettings.swift */; };
+		F00000000000000000000012 /* RtspCams/CameraEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000011 /* RtspCams/CameraEditor.swift */; };
+		F00000000000000000000014 /* RtspCams/TestHooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000013 /* RtspCams/TestHooks.swift */; };
+		F00000000000000000000016 /* RtspCams/CaptureMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000015 /* RtspCams/CaptureMetadata.swift */; };
+		F00000000000000000000018 /* RtspCams/RTSPSTunnel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000017 /* RtspCams/RTSPSTunnel.swift */; };
+		F00000000000000000000004 /* RtspCams/LargeFrameRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* RtspCams/LargeFrameRenderer.swift */; };
+		E00000000000000000000002 /* RtspCams/StreamCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000001 /* RtspCams/StreamCapture.swift */; };
+		E00000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000003 /* Assets.xcassets */; };
+		E00000000000000000000008 /* Fixtures/FixtureCapture8K.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000007 /* Fixtures/FixtureCapture8K.mp4 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B0000000000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000004;
+			remoteInfo = RtspCams;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C00000000000000000000007 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				C00000000000000000000008 /* MobileVLCKit.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000005 /* Viewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Viewer.swift; path = RtspCams/Viewer.swift; sourceTree = "<group>"; };
+		A00000000000000000000006 /* RtspCams.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = RtspCams.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0000000000000000000000F /* ViewportGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ViewportGeometry.swift; path = RtspCams/ViewportGeometry.swift; sourceTree = "<group>"; };
+		B00000000000000000000001 /* Tests/RtspCamsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/RtspCamsUITests.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* RtspCamsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = RtspCamsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000001 /* RtspCams/StreamPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/StreamPlayback.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* RtspCams/StreamAddress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/StreamAddress.swift; sourceTree = "<group>"; };
+		C00000000000000000000005 /* MobileVLCKit.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = MobileVLCKit.xcframework; path = "Vendor/MobileVLCKit-binary/MobileVLCKit.xcframework"; sourceTree = "<group>"; };
+		C00000000000000000000009 /* Fixtures/FixtureMotion.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fixtures/FixtureMotion.mp4; sourceTree = "<group>"; };
+		F00000000000000000000019 /* Licenses/LGPL-2.1.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Licenses/LGPL-2.1.txt; sourceTree = "<group>"; };
+		F00000000000000000000030 /* Licenses/THIRD-PARTY-NOTICES.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Licenses/THIRD-PARTY-NOTICES.txt; sourceTree = "<group>"; };
+		F0000000000000000000001B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D00000000000000000000001 /* RtspCams/CameraConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/CameraConfiguration.swift; sourceTree = "<group>"; };
+		D00000000000000000000002 /* RtspCams/ConnectionPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/ConnectionPolicy.swift; sourceTree = "<group>"; };
+		D00000000000000000000005 /* RtspCams/CameraHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/CameraHome.swift; sourceTree = "<group>"; };
+		F00000000000000000000001 /* RtspCams/HEVCRewrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/HEVCRewrap.swift; sourceTree = "<group>"; };
+		F00000000000000000000007 /* RtspCams/App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/App.swift; sourceTree = "<group>"; };
+		F00000000000000000000009 /* RtspCams/CameraSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/CameraSettings.swift; sourceTree = "<group>"; };
+		F00000000000000000000011 /* RtspCams/CameraEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/CameraEditor.swift; sourceTree = "<group>"; };
+		F00000000000000000000013 /* RtspCams/TestHooks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/TestHooks.swift; sourceTree = "<group>"; };
+		F00000000000000000000015 /* RtspCams/CaptureMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/CaptureMetadata.swift; sourceTree = "<group>"; };
+		F00000000000000000000017 /* RtspCams/RTSPSTunnel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/RTSPSTunnel.swift; sourceTree = "<group>"; };
+		F00000000000000000000003 /* RtspCams/LargeFrameRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/LargeFrameRenderer.swift; sourceTree = "<group>"; };
+		E00000000000000000000001 /* RtspCams/StreamCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RtspCams/StreamCapture.swift; sourceTree = "<group>"; };
+		E00000000000000000000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E00000000000000000000007 /* Fixtures/FixtureCapture8K.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fixtures/FixtureCapture8K.mp4; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00000000000000000000006 /* MobileVLCKit.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B00000000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000005 /* Viewer.swift */,
+				A0000000000000000000000F /* ViewportGeometry.swift */,
+				C00000000000000000000001 /* RtspCams/StreamPlayback.swift */,
+				C00000000000000000000002 /* RtspCams/StreamAddress.swift */,
+				D00000000000000000000001 /* RtspCams/CameraConfiguration.swift */,
+				D00000000000000000000002 /* RtspCams/ConnectionPolicy.swift */,
+				D00000000000000000000005 /* RtspCams/CameraHome.swift */,
+				E00000000000000000000001 /* RtspCams/StreamCapture.swift */,
+				F00000000000000000000001 /* RtspCams/HEVCRewrap.swift */,
+				F00000000000000000000003 /* RtspCams/LargeFrameRenderer.swift */,
+				F00000000000000000000017 /* RtspCams/RTSPSTunnel.swift */,
+				F00000000000000000000015 /* RtspCams/CaptureMetadata.swift */,
+				F00000000000000000000013 /* RtspCams/TestHooks.swift */,
+				F00000000000000000000011 /* RtspCams/CameraEditor.swift */,
+				F00000000000000000000009 /* RtspCams/CameraSettings.swift */,
+				F00000000000000000000007 /* RtspCams/App.swift */,
+				E00000000000000000000003 /* Assets.xcassets */,
+				E00000000000000000000007 /* Fixtures/FixtureCapture8K.mp4 */,
+				C00000000000000000000005 /* MobileVLCKit.xcframework */,
+				C00000000000000000000009 /* Fixtures/FixtureMotion.mp4 */,
+				F00000000000000000000019 /* Licenses/LGPL-2.1.txt */,
+				F00000000000000000000030 /* Licenses/THIRD-PARTY-NOTICES.txt */,
+				F0000000000000000000001B /* PrivacyInfo.xcprivacy */,
+				B00000000000000000000001 /* Tests/RtspCamsUITests.swift */,
+				A00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000006 /* RtspCams.app */,
+				B00000000000000000000002 /* RtspCamsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000004 /* RtspCams */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0000000000000000000000A /* Build configuration list for PBXNativeTarget "RtspCams" */;
+			buildPhases = (
+				A00000000000000000000007 /* Sources */,
+				A00000000000000000000008 /* Frameworks */,
+				C00000000000000000000007 /* Embed Frameworks */,
+				D10000000000000000000001 /* Thin MobileVLCKit */,
+				C0000000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RtspCams;
+			productName = RtspCams;
+			productReference = A00000000000000000000006 /* RtspCams.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B00000000000000000000003 /* RtspCamsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B00000000000000000000004 /* Build configuration list for PBXNativeTarget "RtspCamsUITests" */;
+			buildPhases = (
+				B00000000000000000000005 /* Sources */,
+				B00000000000000000000006 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B00000000000000000000007 /* PBXTargetDependency */,
+			);
+			name = RtspCamsUITests;
+			productName = RtspCamsUITests;
+			productReference = B00000000000000000000002 /* RtspCamsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = A00000000000000000000009 /* Build configuration list for PBXProject "RtspCams" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000002;
+			productRefGroup = A00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000004 /* RtspCams */,
+				B00000000000000000000003 /* RtspCamsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C0000000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0000000000000000000000B /* Fixtures/FixtureMotion.mp4 in Resources */,
+				F0000000000000000000001A /* Licenses/LGPL-2.1.txt in Resources */,
+				F00000000000000000000031 /* Licenses/THIRD-PARTY-NOTICES.txt in Resources */,
+				F0000000000000000000001C /* PrivacyInfo.xcprivacy in Resources */,
+				E00000000000000000000004 /* Assets.xcassets in Resources */,
+				E00000000000000000000008 /* Fixtures/FixtureCapture8K.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D10000000000000000000001 /* Thin MobileVLCKit */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Thin MobileVLCKit";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# App Store builds: keep only the architectures being built (the VideoLAN\n# framework also carries 32-bit armv7/armv7s code), then sign it again.\nFW=\"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MobileVLCKit.framework\"\nBIN=\"$FW/MobileVLCKit\"\n[ -f \"$BIN\" ] || exit 0\nhave=$(lipo -archs \"$BIN\")\nkeep=\"\"\nfor a in $ARCHS; do case \" $have \" in *\" $a \"*) keep=\"$keep $a\";; esac; done\n[ -n \"$keep\" ] || exit 0\n[ \"$(echo $have | wc -w)\" -gt \"$(echo $keep | wc -w)\" ] || exit 0\nargs=\"\"; for a in $keep; do args=\"$args -extract $a\"; done\nlipo \"$BIN\" $args -output \"$BIN.thin\" && mv \"$BIN.thin\" \"$BIN\"\nif [ -n \"${EXPANDED_CODE_SIGN_IDENTITY:-}\" ]; then\n  codesign --force --sign \"$EXPANDED_CODE_SIGN_IDENTITY\" --preserve-metadata=identifier,entitlements,flags \"$FW\"\nfi\necho \"MobileVLCKit:$keep (was: $have)\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000000B /* Viewer.swift in Sources */,
+				A00000000000000000000010 /* ViewportGeometry.swift in Sources */,
+				C00000000000000000000003 /* RtspCams/StreamPlayback.swift in Sources */,
+				C00000000000000000000004 /* RtspCams/StreamAddress.swift in Sources */,
+				D00000000000000000000003 /* RtspCams/CameraConfiguration.swift in Sources */,
+				D00000000000000000000004 /* RtspCams/ConnectionPolicy.swift in Sources */,
+				D00000000000000000000006 /* RtspCams/CameraHome.swift in Sources */,
+				E00000000000000000000002 /* RtspCams/StreamCapture.swift in Sources */,
+				F00000000000000000000002 /* RtspCams/HEVCRewrap.swift in Sources */,
+				F00000000000000000000004 /* RtspCams/LargeFrameRenderer.swift in Sources */,
+				F00000000000000000000018 /* RtspCams/RTSPSTunnel.swift in Sources */,
+				F00000000000000000000016 /* RtspCams/CaptureMetadata.swift in Sources */,
+				F00000000000000000000014 /* RtspCams/TestHooks.swift in Sources */,
+				F00000000000000000000012 /* RtspCams/CameraEditor.swift in Sources */,
+				F00000000000000000000010 /* RtspCams/CameraSettings.swift in Sources */,
+				F00000000000000000000008 /* RtspCams/App.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B00000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0000000000000000000000A /* Tests/RtspCamsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B00000000000000000000007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00000000000000000000004 /* RtspCams */;
+			targetProxy = B0000000000000000000000B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A0000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A0000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A0000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RTSP Cams";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Radhakrishna Giduthuri";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "RTSP Cams connects directly to cameras on your local network to show their live video. Nothing is sent anywhere else.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "RTSP Cams saves the photos and videos you capture to your library. Each capture includes the camera's name and network address.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.praxmati.RtspCams;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					FixtureCapture8K.mp4,
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RTSP Cams";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Radhakrishna Giduthuri";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "RTSP Cams connects directly to cameras on your local network to show their live video. Nothing is sent anywhere else.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "RTSP Cams saves the photos and videos you capture to your library. Each capture includes the camera's name and network address.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.praxmati.RtspCams;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B00000000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.praxmati.RtspCams.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = RtspCams;
+			};
+			name = Debug;
+		};
+		B00000000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.praxmati.RtspCams.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = RtspCams;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000009 /* Build configuration list for PBXProject "RtspCams" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0000000000000000000000C /* Debug */,
+				A0000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0000000000000000000000A /* Build configuration list for PBXNativeTarget "RtspCams" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0000000000000000000000E /* Debug */,
+				A00000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B00000000000000000000004 /* Build configuration list for PBXNativeTarget "RtspCamsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00000000000000000000008 /* Debug */,
+				B00000000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
